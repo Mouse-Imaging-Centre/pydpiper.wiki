@@ -1,1 +1,3 @@
-Welcome to the pydpiper wiki!
+The pydpiper wiki currently lives here:
+
+https://wiki.phenogenomics.ca/display/MICePub/Pydpiper
