@@ -3,7 +3,7 @@
 * MBM.py
 * MAGeT.py
 * twolevel_model_building.py
-* registration_chain.py
+* [[registration_chain.py|Registration chain]]
 
 # Pydpiper 1
 The pydpiper (version 1) wiki currently lives here:
