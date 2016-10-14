@@ -8,7 +8,8 @@ TODO:
 * how do we create a mask
 * note about Darren vs RC depending on the input data.
 * use Chris's new threshold function to get thresholds instead of [3,3] ...
-* add note on how to generate atlases below
+* add note on how to generate atlases below (and add atlas generation to the registration chain ...)
+* make this HOWTO into a Sweave/Rmarkdown document ...
 
 # Analyzing a pipeline
 When your pipeline is finished, a comma separated values (csv) file is generated that can directly be used in R to analyze your data.
