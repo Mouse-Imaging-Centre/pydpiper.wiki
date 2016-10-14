@@ -63,3 +63,16 @@ anatlm_out <- anatLm(~ sex, rc_data_p65_no_blur, vols_p65_combined)
 anatFDR(anatlm_out)
 anatlm_out[order(abs(anatlm_out[,"tvalue-sexmale"])),]
 ```
+
+### longitudinal analysis
+
+Here we give an example for a single structure only...
+```
+rc_data_long_no_blur <- subset(rc_data, rc_data$fwhm == 0.0)
+anat <- anatGetAll(rc_data_long_no_blur$log_det_absolute_second_level, atlas=your_atlas, method="jacobians", defs=your_label_defs)
+anat_combined <- anatCombineStructures(anat, defs=your_label_defs)
+
+rc_data_long_no_blur$bnst <- anat_combined[, "bed nucleus of stria terminalis"]
+
+ggplot(data=rc_data_long_no_blur, aes(x=timepoint, y=bnst, group=subject_id, color=sex)) + geom_point(alpha=0.3)+geom_line(alpha=0.3)+stat_smooth(aes(group=sex))
+```
