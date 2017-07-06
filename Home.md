@@ -14,7 +14,7 @@ The <pipeline_name>_finished_stages file contains a rather uninformative list of
 
 Each executor typically creates its own log file; these can be accessed in the logs/ subdirectory of the pipeline output directory, although it's sometimes a bit tedious to associate an executor with its stages.  For the moment, `grep` is often a good option.
 
-Individual stages also redirect stdout/stderr to a log file; this will typically be reported in the pipeline.log file and at the command line in case of an error, but for single-output stages is typically of form "<dir of output>/../log/<command producing output>/<output name without extension>.log".
+Individual stages also redirect stdout/stderr to a log file; this will typically be reported in the pipeline.log file and at the command line in case of an error, but for single-output stages is typically of form "[dir of output]/../log/[command producing output]/[output name without extension].log".
 
 ## Tips
 
