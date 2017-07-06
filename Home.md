@@ -12,6 +12,10 @@ An important source of truth is the pipeline.log file created in the pipeline's 
 
 The <pipeline_name>_finished_stages file contains a rather uninformative list of completed stages by their number; you can perform a join (using, e.g., Python's Pandas or R's tidyverse) with the <pipeline_name>_stages.txt file to determine which commands have run.
 
+Each executor typically creates its own log file; these can be accessed in the logs/ subdirectory of the pipeline output directory, although it's sometimes a bit tedious to associate an executor with its stages.  For the moment, `grep` is often a good option.
+
+Individual stages also redirect stdout/stderr to a log file; this will typically be reported in the pipeline.log file and at the command line in case of an error, but for single-output stages is typically of form "<dir of output>/../log/<command producing output>/<output name without extension>.log".
+
 ## Tips
 
 * Keep your pipeline name (`--pipeline-name`) and ideally your input filenames relatively short.  Our filename propagation is currently rather unwieldy and longer paths risk running over certain program-specific filename length limits, preventing the pipeline from starting.
