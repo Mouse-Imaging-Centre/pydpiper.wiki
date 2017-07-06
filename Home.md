@@ -18,7 +18,7 @@ Individual stages also redirect stdout/stderr to a log file; this will typically
 
 ## Restarting
 
-Pydpiper applications which don't finish processing (due to crash, user cancellation, etc.) will remember previously finished computation across runs, provided the relevant directories and options aren't changed.  This is based on a traversal of the dependency graph, so, e.g., restarting with a change to the nonlinear registration options won't affect the previous parts of the pipeline (unless these options are also used for masking).
+Pydpiper applications which don't finish processing (due to crash, user cancellation, etc.) will remember previously finished computation across runs, provided the relevant directories and options aren't changed.  This is based on a traversal of the dependency graph, so, e.g., restarting with a change to the nonlinear registration options won't affect the previous parts of the pipeline (unless these options are also used for masking).  At the moment, restarting uses the `..._finished_stages` file rather than the actual output files on disk, so deleting these will cause errors on a restart; deleting the `finished_stages` file will cause a restart from the beginning.
 
 ## Tips
 
