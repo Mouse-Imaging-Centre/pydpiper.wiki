@@ -4,6 +4,16 @@ Pydpiper is a set of Python libraries and associated executables intended primar
 
 Pydpiper code can be used from within Python or packaged into an application and called from the shell.  Roughly speaking, the process is as follows:  first, executing Pydpiper code determines the overall topology of a pipeline and the filenames of the input and output files of each step, compiling a graph of "stages" to be scheduled for execution; second, the Pydpiper server spawns "executors" (either remote jobs on a compute grid or subprocesses on a local machine) which get stages (usually shell commands) from the server as their dependencies are satisfied and run them.
 
+## Overview of common arguments
+
+General arguments include `--pipeline-name` (to avoid annoying defaults), and `--num-executors`.  The latter could in principle be determined semi-automatically but we don't really do this.  If your grid setup assigns one processor per executor, then a good choice is perhaps the maximum "width" of expensive parts of your pipeline graph.  For model building alone, this is usually just the number of input files; if also running MAGeT, it might be 25 times the number of input files.
+
+Another important registration argument is `--init-model`, which specifies the path to a (currently MINC) file to which the input files will be rigidly aligned.  Somewhat counterintuitively, the code expects the presence of a number of auxiliary files (TODO: link to documentation elsewhere).  Alternatively, one may specify `--initial-target` or `--bootstrap`, but this is not recommended since these don't result in masks being applied to your inputs (although this is OK if you've masked them yourself and provided the masks to Pydpiper using the `--csv-file` argument).
+
+You can (or must) specify various registration protocols in Pydpiper-specific format; see the `applications_testing/test_data` directory for examples.
+
+Other execution-related arguments (`--mem`, `--time`, `--max-walltime`) can be set in a site-wide config file specified by either the `--config-file` flag or the `$PYDPIPER_CONFIG_FILE` shell variable.  See the `config/` directory in the code repository for some examples.
+
 ## Monitoring an executing pipeline
 
 Running the included check_pipeline_status.py script with a pipeline's <pipeline_name>_uri file as argument will provide a summary of running and finished stages, number of running executors, and other information.
