@@ -2,7 +2,7 @@ Pydpiper is a set of Python libraries and associated executables intended primar
 
 ## Conceptual overview
 
-Pydpiper code can be used from within Python or packaged into an application and called from the shell.  Roughly speaking, the process is as follows:  first, executing Pydpiper code determines the overall topology of a pipeline and the filenames of the input and output files of each step, compiling a graph of "stages" to be scheduled for execution; second, the Pydpiper server creates 'executors' (either remote jobs on a compute grid or subprocess on a local machine) which get stages (usually shell commands) from the server as their dependencies are satisfied and run them.
+Pydpiper code can be used from within Python or packaged into an application and called from the shell.  Roughly speaking, the process is as follows:  first, executing Pydpiper code determines the overall topology of a pipeline and the filenames of the input and output files of each step, compiling a graph of "stages" to be scheduled for execution; second, the Pydpiper server spawns "executors" (either remote jobs on a compute grid or subprocesses on a local machine) which get stages (usually shell commands) from the server as their dependencies are satisfied and run them.
 
 ## Monitoring an executing pipeline
 
