@@ -46,4 +46,4 @@ Pydpiper applications which don't finish processing (due to crash, user cancella
 
 The pydpiper (version 1) wiki currently lives here:
 
-https://wiki.phenogenomics.ca/display/MICePub/Pydpiper
+https://wiki.mouseimaging.ca/display/MICePub/Pydpiper
