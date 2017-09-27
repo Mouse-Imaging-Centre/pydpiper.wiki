@@ -46,8 +46,8 @@ The flags available are `blur`, `step`, `gradient`, `simplex`, and `w_translatio
 | Flag; values | Description |
 | ------------- | ------------- |
 |`"blur";0.3;0.2;0.15` | same as above but **NOT IMPLEMENTED CURRENTLY** for ANTS |
-|`"gradient";False,True;False,True;False,True`| Note there are two options per level, as gradient can be used for the non-blurred and blurred intensity image similarity |
-|`"similarity_metric";"CC,CC";"CC,CC";"CC,CC"`| Metric used for similarity measure, CC - Normalized Cross-correlation, two values for the intensity and blurred images |
+|`"gradient";False,True;False,True;False,True`| Note there are two options per level, as the second image metric command in to ATNs is the gradient image which can be blurred |
+|`"similarity_metric";"CC,CC";"CC,CC";"CC,CC"`| Metric used for similarity measure, CC - Normalized Cross-correlation, two values for the intensity and gradient images |
 |`"weight";"1,1";"1,1";"1,1"`| Weight used for each image metric command, typically 1 unless different contrasts for each image metric|
 |`"radius_or_histo";"3,3";"3,3";"3,3"`| metric radius (for CC metric) in voxels |
 |`"transformation";"SyN[0.1]";"SyN[0.1]";"SyN[0.1]"`| Metric for transformation, step length in voxels, other options are available seen ANTS --help |
