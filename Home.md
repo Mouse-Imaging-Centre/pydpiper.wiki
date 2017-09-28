@@ -34,7 +34,7 @@ Pydpiper applications which don't finish processing (due to crash, user cancella
 
 * Keep your pipeline name (`--pipeline-name`) and ideally your input filenames relatively short.  Our filename propagation is currently rather unwieldy and longer paths risk running over certain program-specific filename length limits, preventing the pipeline from starting.
 * In principle one can start additional executors (via `pipeline_executor.py --uri-file ... --num-executors ...` ) from the command line, but as we rarely do this we're not certain how well this works.
-* You can create csv files which are lists of input files and their masks (optional). The csv file structure is two columns named `file` and `mask_file`. This works for MBM.py and MAGeT.py (not for NLIN.py). 
+* You can create csv files which are lists of input files and their masks (optional). The csv file structure is two columns named `file` and `mask_file`. This works for `MBM.py` and `MAGeT.py` (not for `NLIN.py`). 
 
 # Pydpiper 2
 
