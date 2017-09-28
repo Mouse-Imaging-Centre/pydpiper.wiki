@@ -1,6 +1,6 @@
 # Protocol file structure
 
-Simply the parameters and structure of protocol files to help understand and construct your own. These are csv styled files read by pydpiper to construct a pipeline. This documentation was written using version `2.0.9`
+This is a short note on the parameters and structure of protocol files to help understand and construct your own. These are csv styled files read by pydpiper to construct a pipeline. This documentation was written using version `2.0.9`
 
 1. [Linear](#linear-registration-protocol-files)
 2. [Nonlinear - Minctracc](#minctracc)
