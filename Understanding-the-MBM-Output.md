@@ -1,6 +1,8 @@
-*The MBM (mouse-build-model) pipeline outputs three csv files containing pointers to processed files necessary for statistical analysis.*
+The MBM (mouse-build-model) pipeline outputs three csv files containing pointers to processed files necessary for statistical analysis.
 
-h1. transforms.csv contains 11 columns:
+---
+
+# transforms.csv contains 11 columns:
 
 * 'lsq12_nlin_xfm'
 * 'overall_xfm'
