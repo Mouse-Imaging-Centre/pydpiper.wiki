@@ -8,8 +8,8 @@ The MBM (mouse-build-model) pipeline outputs three csv files containing pointers
 
 * `lsq12_nlin_xfm <- [VOLUME]_N_I_lsq6_lsq12_and_nlin.xfm`
 
-* `overall_xfm <- [VOLUME]__concat_lsq6_N_I_lsq6_lsq12_and_nlin.xfm
-The 3x4 matrix contains the lsq
+* `overall_xfm <- [VOLUME]__concat_lsq6_N_I_lsq6_lsq12_and_nlin.xfm`
+The 3x4 matrix contains the 3x3 lsq6 matrix and 3x1 translation vector.
 
 * `rigid_xfm <- [VOLUME]_lsq6.xfm`
 The 3x4 matrix contains the lsq6 transformation (rotation and shear), augmented with the displacement vector.
