@@ -2,7 +2,7 @@ The MBM (mouse-build-model) pipeline outputs three csv files containing pointers
 
 ---
 
-* If '11.1_coil15_distcorr.mnc' is the name of the input volume file, [VOLUME] denotes '11.1_coil15_distcorr' *
+* If `11.1_coil15_distcorr.mnc` is the name of the input volume file, [VOLUME] denotes '11.1_coil15_distcorr' *
 
 # transforms.csv contains 10 columns:
 
