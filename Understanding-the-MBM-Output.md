@@ -37,3 +37,22 @@ This is the minc file after having undergone non-uniformity correction, intensit
 This is the minc file re-sampled into the common space.
 
 ## determinants.csv contains 7 columns and is not _tidy_
+
+* `fwhm <- [FWHM]`
+This is the full-width-half-maximum value of the isotropic 3D Gaussian blurring kernel in mm. For each distinct value of `fwhm`, the rows are duplicated.
+
+* `inv_xfm <- [VOLUME]_N_I_lsq6_lsq12_and_nlin.xfm`
+This is the same as `lsq12_nlin_xfm` of transforms.csv.
+
+* `log_full_det <- [VOLUME]_N_I_lsq6_lsq12_and_nlin_inverted_displ_log_det_abs_fwhm[FWHM].mnc`
+
+* `log_nlin_det <- [VOLUME]_N_I_lsq6_lsq12_and_nlin__concat_inverted_linear_part_displ_log_det_rel_fwhm[FWHM].mnc
+
+* `xfm <- [VOLUME]_N_I_lsq6_lsq12_and_nlin_inverted.xfm`
+This is the inverse of `inv_xfm` or `lsq12_nlin_xfm` of transforms.csv—the transform from nlin space to lsq6 space.
+
+* `log_nlin_det_common <- [VOLUME]_N_I_lsq6_lsq12_and_nlin__concat_inverted_linear_part_displ_log_det_rel_fwhm[FWHM]_res_to_second_level-nlin-3_common.mnc`
+
+* `log_full_det_common <- [VOLUME]_N_I_lsq6_lsq12_and_nlin_inverted_displ_log_det_abs_fwhm[FWHM]_res_to_second_level-nlin-3_common.mnc`
+
+## analysis.csv is the join of input.csv, transforms.csv, and determinants.csv
