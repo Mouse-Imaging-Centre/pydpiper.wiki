@@ -60,4 +60,4 @@ This minc file is `log_nlin_det` resampled into the common space.
 This minc file is `log_full_det` resampled into the common space.
 
 ## analysis.csv
-analysis.csv is the join of input.csv, transforms.csv, and determinants.csv with the `xfm` and `inv_xfm` columns from determinants.csv dropped, and an extra column pointing to the label files resulting from maget. It is a convenient catchall database that relates the input features, native filenames and output filenames necessary for analysis.
+analysis.csv is a convenient catchall database that relates the input features, native filenames and output filenames necessary for analysis. It is the join of input.csv, transforms.csv, and determinants.csv with the `xfm` and `inv_xfm` columns from determinants.csv dropped. It has extra columns pointing to the label files resulting from maget and the nlin-resampled masks.
