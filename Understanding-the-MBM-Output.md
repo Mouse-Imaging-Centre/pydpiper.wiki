@@ -45,14 +45,19 @@ This is the full-width-half-maximum value of the isotropic 3D Gaussian blurring 
 This is the same as `lsq12_nlin_xfm` of transforms.csv.
 
 * `log_full_det <- [VOLUME]_N_I_lsq6_lsq12_and_nlin_inverted_displ_log_det_abs_fwhm[FWHM].mnc`
+This minc file contains the logarithm of the determinant of the lsq12 and nlin transformation in nlin space.
 
 * `log_nlin_det <- [VOLUME]_N_I_lsq6_lsq12_and_nlin__concat_inverted_linear_part_displ_log_det_rel_fwhm[FWHM].mnc
+This minc file contains the logarithm of the determinant of the nlin transformation in nlin space.
 
 * `xfm <- [VOLUME]_N_I_lsq6_lsq12_and_nlin_inverted.xfm`
 This is the inverse of `inv_xfm` or `lsq12_nlin_xfm` of transforms.csv—the transform from nlin space to lsq6 space.
 
 * `log_nlin_det_common <- [VOLUME]_N_I_lsq6_lsq12_and_nlin__concat_inverted_linear_part_displ_log_det_rel_fwhm[FWHM]_res_to_second_level-nlin-3_common.mnc`
+This minc file is `log_nlin_det` resampled into the common space.
 
 * `log_full_det_common <- [VOLUME]_N_I_lsq6_lsq12_and_nlin_inverted_displ_log_det_abs_fwhm[FWHM]_res_to_second_level-nlin-3_common.mnc`
+This minc file is `log_full_det` resampled into the common space.
 
-## analysis.csv is the join of input.csv, transforms.csv, and determinants.csv
+## analysis.csv
+analysis.csv is the join of input.csv, transforms.csv, and determinants.csv with the `xfm` and `inv_xfm` columns from determinants.csv dropped. It is a convenient catchall database that relates the input features, native filenames and output filenames necessary for analysis.
