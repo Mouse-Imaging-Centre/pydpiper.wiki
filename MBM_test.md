@@ -12,7 +12,8 @@ wget repo.mouseimaging.ca/repo/Pydpiper_test_files/test-data_20180925.tar.gz
 tar -xjf test-data_20180925.tar.gz test-data_20180925
 ```
 
-Running MBM.py on the command line
+Running MBM.py on the command line - this no longer works!!!
+
 ----------------------------------
 
 Run `tail -F MBM_out.txt` to track the standard output of the following MBM.py call. This MBM.py call runs a 6 parameter alignment towards an initial model assuming the input files have a random orientation scanned in different coils/spaces (lsq6-large-rotations), then runs a 12 parameter alignment towards a linear consensus average, then a non-linear alignment towards a non-linear consensus average; MAGeT segmentation is done on the lsq6 files to segment the brains.
