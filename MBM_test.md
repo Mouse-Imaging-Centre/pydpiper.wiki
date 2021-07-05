@@ -34,7 +34,6 @@ MBM.py --pipeline-name=MBM_test \
 --maget-masking-nlin-protocol test-data_20180925/default_nlin_MAGeT_minctracc_prot.csv \
 \
 --lsq12-protocol test-data_20180925/Pydpiper_testing_default_lsq12.csv \
---no-common-space-registration \
 >> MBM_out.txt
 ```
 
